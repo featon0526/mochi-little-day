@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#d5c2d8" />
+<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+<title>Mochi's Little Day · 小糯米的一天</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="app" id="app">
+
+  <div class="stage" id="stage">
+    <div class="scene is-active" id="s0">
+      <video class="back" muted playsinline preload="auto" aria-hidden="true"></video>
+      <video class="main" muted playsinline preload="auto" disablepictureinpicture></video>
+    </div>
+    <div class="scene" id="s1">
+      <video class="back" muted playsinline preload="auto" aria-hidden="true"></video>
+      <video class="main" muted playsinline preload="auto" disablepictureinpicture></video>
+    </div>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="fx" id="fx" aria-hidden="true"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand__name">Mochi's Little Day</span>
+      <span class="brand__sub">小猫日志 · 11 幕</span>
+    </div>
+    <nav class="nav" id="nav" aria-label="主场景"></nav>
+    <div class="topbar__right">
+      <button class="replay" id="replay" type="button" aria-label="重播">
+        <span class="replay__icon" aria-hidden="true">↺</span><span>重播</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress" id="progress-wrap" aria-hidden="true"><i id="progress"></i></div>
+
+  <section class="copy" id="copy" data-side="left" aria-live="polite">
+    <p class="copy__eyebrow" id="eyebrow"></p>
+    <h1 class="copy__name" id="name"></h1>
+    <p class="copy__text" id="text"></p>
+    <p class="copy__index" id="index"></p>
+  </section>
+
+  <div class="status" id="status" aria-live="off">
+    <span class="status__label">猫咪状态</span>
+    <div class="status__items" id="statusItems"></div>
+  </div>
+
+  <p class="hint" id="hint"><span class="hint__line" aria-hidden="true"></span>向下滚动 · 进入下一幕</p>
+
+  <footer class="timeline">
+    <div class="timeline__nodes" id="timeline"></div>
+  </footer>
+
+  <div class="boot" id="boot"><span>Mochi's Little Day</span></div>
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
